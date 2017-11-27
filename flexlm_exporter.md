@@ -15,7 +15,7 @@ The main goal of this exporter is to expose all information showed by,
    version of the license.
 4. **flexlm_feature_used**: License feature used labeled by app and feature
    name of the license.
-5. **flexlm_feature_used**: License feature used by user labeled by app,
+5. **flexlm_feature_used_users**: License feature used by user labeled by app,
    feature name and username of the license.
 6. **flexlm_reserved_groups**: License feature reserved by group labeled by app,
    feature name and group name of the license.
